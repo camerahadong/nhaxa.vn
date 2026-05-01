@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /quan-tri/
+Disallow: /dang-nhap
+Disallow: /dang-xuat
+
+Sitemap: https://nhaxa.vn/sitemap.xml
